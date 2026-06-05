@@ -39,6 +39,7 @@
 
     <TextView
         android:id="@+id/cityname"
+        android:fontFamily="@font/merriweathersans_bold"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="8dp"
@@ -58,16 +59,18 @@
         android:layout_marginTop="72dp"
         android:layout_marginEnd="36dp"
         android:text="TODAY"
+        android:fontFamily="@font/merriweathersans_bold"
         android:textSize="34sp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toEndOf="@+id/lottieAnimationView"
         app:layout_constraintTop_toBottomOf="@+id/cityname" />
 
     <TextView
-        android:id="@+id/textView8"
+        android:id="@+id/temp"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="00:00C"
+        android:fontFamily="@font/merriweathersans_bold"
         android:textSize="48sp"
         app:layout_constraintEnd_toEndOf="@+id/today"
         app:layout_constraintStart_toStartOf="@+id/today"
@@ -80,30 +83,33 @@
         android:layout_marginStart="48dp"
         android:layout_marginTop="20dp"
         android:text="SUNNY"
+        android:fontFamily="@font/merriweathersans_bold"
         android:textSize="24sp"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/lottieAnimationView" />
 
     <TextView
-        android:id="@+id/max_tem"
+        android:id="@+id/max"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="4dp"
-        android:layout_marginEnd="156dp"
+        android:layout_marginEnd="120dp"
+        android:fontFamily="@font/merriweathersans_bold"
         android:text="MAX:00 00C"
         android:textSize="16sp"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/textView8" />
+        app:layout_constraintTop_toBottomOf="@+id/temp" />
 
     <TextView
-        android:id="@+id/min_tem"
+        android:id="@+id/min"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="MIN 00:00C"
         android:textSize="16sp"
-        app:layout_constraintEnd_toEndOf="@+id/max_tem"
-        app:layout_constraintStart_toStartOf="@+id/max_tem"
-        app:layout_constraintTop_toBottomOf="@+id/max_tem" />
+        android:fontFamily="@font/merriweathersans_bold"
+        app:layout_constraintEnd_toEndOf="@+id/max"
+        app:layout_constraintStart_toStartOf="@+id/max"
+        app:layout_constraintTop_toBottomOf="@+id/max" />
 
     <TextView
         android:id="@+id/day"
@@ -113,9 +119,10 @@
         android:layout_marginBottom="14dp"
         android:text="MONDAY"
         app:layout_constraintBottom_toTopOf="@+id/date"
-        app:layout_constraintEnd_toEndOf="@+id/min_tem"
-        app:layout_constraintStart_toStartOf="@+id/min_tem"
-        app:layout_constraintTop_toBottomOf="@+id/max_tem" />
+        app:layout_constraintEnd_toEndOf="@+id/min"
+        android:fontFamily="@font/merriweathersans_bold"
+        app:layout_constraintStart_toStartOf="@+id/min"
+        app:layout_constraintTop_toBottomOf="@+id/max" />
 
     <TextView
         android:id="@+id/date"
@@ -126,6 +133,7 @@
         android:text="12 SEPTEMBER"
         app:layout_constraintBottom_toTopOf="@+id/frameLayout2"
         app:layout_constraintEnd_toEndOf="@+id/day"
+        android:fontFamily="@font/merriweathersans_bold"
         app:layout_constraintStart_toStartOf="@+id/day"
         app:layout_constraintTop_toTopOf="parent" />
 
@@ -194,6 +202,7 @@
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:layout_gravity="center"
+                            android:fontFamily="@font/merriweathersans_bold"
                             app:srcCompat="@drawable/humidity" />
 
                         <TextView
@@ -201,6 +210,7 @@ android:id="@+id/humidity"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:gravity="center"
+                            android:fontFamily="@font/merriweathersans_bold"
                             android:text="0.0%" />
 
                         <TextView
@@ -208,6 +218,7 @@ android:id="@+id/humidity"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:gravity="center"
+                            android:fontFamily="@font/merriweathersans_bold"
                             android:text="Humidity" />
                     </LinearLayout>
 
@@ -270,11 +281,13 @@ android:id="@+id/humidity"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_gravity="center"
+                    android:fontFamily="@font/merriweathersans_bold"
                     app:srcCompat="@drawable/wind" />
 
                 <TextView
 android:id="@+id/windspeed"
                     android:layout_width="match_parent"
+                    android:fontFamily="@font/merriweathersans_bold"
                     android:layout_height="wrap_content"
                     android:gravity="center"
                     android:text="0.00m/s" />
@@ -284,6 +297,7 @@ android:id="@+id/windspeed"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:gravity="center"
+                    android:fontFamily="@font/merriweathersans_bold"
                     android:text="windspeed" />
             </LinearLayout>
 
@@ -301,12 +315,14 @@ android:id="@+id/windspeed"
 
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
+                    android:fontFamily="@font/merriweathersans_bold"
                     android:layout_gravity="center"
                     app:srcCompat="@drawable/conditions" />
 
                 <TextView
 android:id="@+id/condition"
                     android:layout_width="match_parent"
+                    android:fontFamily="@font/merriweathersans_bold"
                     android:layout_height="wrap_content"
                     android:gravity="center"
                     android:textAllCaps="true"
@@ -317,6 +333,7 @@ android:id="@+id/condition"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:gravity="center"
+                    android:fontFamily="@font/merriweathersans_bold"
                     android:text="condition" />
             </LinearLayout>
 
@@ -353,6 +370,8 @@ android:id="@+id/condition"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:layout_gravity="center"
+
+                            android:fontFamily="@font/merriweathersans_bold"
                             app:srcCompat="@drawable/sunrise" />
 
                         <TextView
@@ -360,6 +379,7 @@ android:id="@+id/sunrise"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:gravity="center"
+                            android:fontFamily="@font/merriweathersans_bold"
                             android:text="00:00" />
 
                         <TextView
@@ -367,6 +387,7 @@ android:id="@+id/sunrise"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:gravity="center"
+                            android:fontFamily="@font/merriweathersans_bold"
                             android:text="sunrise" />
                     </LinearLayout>
 
@@ -506,6 +527,7 @@ android:id="@+id/sunrise"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_gravity="center"
+                    android:fontFamily="@font/merriweathersans_bold"
                     app:srcCompat="@drawable/sunset" />
 
                 <TextView
@@ -513,6 +535,7 @@ android:id="@+id/sunset"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:gravity="center"
+                    android:fontFamily="@font/merriweathersans_bold"
                     android:text="00:00" />
 
                 <TextView
@@ -520,6 +543,7 @@ android:id="@+id/sunset"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:gravity="center"
+                    android:fontFamily="@font/merriweathersans_bold"
                     android:text="sunset" />
             </LinearLayout>
 
@@ -537,11 +561,13 @@ android:id="@+id/sunset"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_gravity="center"
+                    android:fontFamily="@font/merriweathersans_bold"
                     app:srcCompat="@drawable/sea" />
 
                 <TextView
 android:id="@+id/sea"
                     android:layout_width="match_parent"
+                    android:fontFamily="@font/merriweathersans_bold"
                     android:layout_height="wrap_content"
                     android:gravity="center"
                     android:text="0000 hpa" />
@@ -551,6 +577,7 @@ android:id="@+id/sea"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:gravity="center"
+                    android:fontFamily="@font/merriweathersans_bold"
                     android:text="sea" />
             </LinearLayout>
         </androidx.constraintlayout.widget.ConstraintLayout>

@@ -9,7 +9,9 @@ android {
             minorApiLevel = 1
         }
     }
-
+buildFeatures{
+    viewBinding = true
+}
     defaultConfig {
         applicationId = "com.example.weather"
         minSdk = 24
@@ -45,4 +47,8 @@ dependencies {
     androidTestImplementation(libs.androidx.espresso.core)
     androidTestImplementation(libs.androidx.junit)
     implementation("com.airbnb.android:lottie:6.7.1")
+    // GSON converter
+    implementation("com.squareup.retrofit2:converter-gson:2.9.0")
+// retrofit
+    implementation("com.squareup.retrofit2:retrofit:2.9.0")
 }
